@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio Brayan Carrillo</title>
+<meta name="claude:search" content="Portafolio bilingüe (español e inglés) de un desarrollador de software enfocado en ciberseguridad, backend e IoT. Abre con un tótem de directorio dibujado cuya pantalla sirve de navegación. Incluye experiencia laboral con logo de la empresa, y tres proyectos con foto o ilustración: tótems interactivos en una plaza comercial, gestión propia de pantallas LED y conciliación de pagos SPEI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+<style>
+/* VOICE  personal website, confident and exact; the work speaks, no slogans
+   IDEA   mall wayfinding signage: his real work is kiosks with a directory, so the site is one
+   PICTURE a drawn directory kiosk whose live screen is the site's navigation
+   COLOUR cobalt sign field, graphite kiosk body (his GitHub #1e2327), white, one red "you are here"
+   TYPE   Barlow Condensed (highway-sign lineage) for display + Barlow for text
+   LAYOUT laptop: kiosk left, name and intro right; phone: name, kiosk, intro */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1e2327);--ink:light-dark(#15191c,#eef1f3);--mut:light-dark(#4b5560,#aab4bd);--line:light-dark(#d4dae0,#3a434c);--cob:light-dark(#2340f0,#2a44d6);--cobd:light-dark(#1a31c4,#1f33a8);--tint:light-dark(#eef1ff,#262d48);--gb:light-dark(#1e2327,#14181b);--red:#ff3b30}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[lang=es] .en,:root[lang=en] .es{display:none!important}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:22px;font-weight:600;margin-bottom:10px}
+p{margin:0 0 14px}a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--cob);color:#fff;padding-bottom:0}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;max-width:1240px;margin:0 auto 36px}
+.top .me{font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:20px;text-decoration:none;margin-right:auto}
+.top a{text-decoration:none;font-weight:500;padding:8px 0}
+.top a:hover{text-decoration:underline;text-underline-offset:4px}
+.lg{font:600 15px Barlow,sans-serif;color:#fff;background:transparent;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
+.lg:hover{background:rgba(255,255,255,.14)}
+.hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"pic t" "pic body";column-gap:clamp(24px,5vw,80px);max-width:1240px;margin:0 auto;align-items:end}
+.ht{grid-area:t;align-self:end}
+.hb{grid-area:body;align-self:start;padding-bottom:56px}
+.hero h1{font-size:clamp(60px,9vw,120px);line-height:.92;margin:0 0 18px}
+.role{font-size:clamp(20px,2.2vw,26px);font-weight:500;margin:0 0 22px;max-width:30ch}
+.lede{max-width:56ch;color:rgba(255,255,255,.9)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid #fff}
+.btn.pri{background:#fff;color:#1a31c4}
+.btn:hover{background:rgba(255,255,255,.14)}
+.mlbox{display:inline-flex;flex-wrap:wrap;gap:12px}
+.ml-open{overflow-wrap:anywhere}
+.btn i,.tags i,.chips i,.fl i,.sk h3 i{font-size:1.15em;line-height:1;flex:none}
+.btn{gap:10px}
+.tags li{display:inline-flex;align-items:center;gap:7px}
+.chips{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{display:inline-flex;align-items:center;gap:7px;border:1.5px solid #3a434c;border-radius:6px;padding:4px 10px;font-size:15px;color:#e3e8ec}
+.sk h3{display:flex;align-items:center;gap:10px}
+.fl{display:inline-flex;align-items:center;gap:8px}
+button.btn{font:inherit;font-weight:600;color:inherit;background:transparent;cursor:pointer}.btn.pri:hover{background:#e6eaff}
+.tw{grid-area:pic;display:grid;justify-items:center;padding-bottom:26px}
+.totem{width:clamp(230px,24vw,300px);aspect-ratio:9/16;background:linear-gradient(90deg,#3a434b 0,#1e2327 14%,#1e2327 80%,#121518);border-radius:22px 22px 8px 8px;padding:14px 12px 44px;position:relative;box-shadow:inset 2px 0 0 rgba(255,255,255,.18)}
+.totem::after{content:"";position:absolute;left:50%;bottom:16px;width:34px;height:6px;margin-left:-17px;border-radius:3px;background:#2d353c}
+.screen{height:100%;background:#f7f9ff;color:#15191c;border-radius:9px;padding:16px 12px 12px;display:flex;flex-direction:column;box-shadow:0 0 0 2px #0e1114,0 0 46px rgba(170,190,255,.45)}
+.sh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #15191c;padding-bottom:8px;margin-bottom:10px}
+.sh b{font:700 22px "Barlow Condensed",sans-serif}
+.here{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;margin:0 0 8px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--red);position:relative;flex:none}
+.dot::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--red);animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{from{transform:scale(.5);opacity:1}to{transform:scale(1.6);opacity:0}}
+.dir{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.dir a{display:flex;align-items:center;gap:10px;min-height:46px;padding:6px 8px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;line-height:1.2;background:#fff;box-shadow:0 1px 0 #d4dae0}
+.dir a:hover{background:#e6eaff}
+.ic{width:30px;height:30px;border-radius:7px;background:#2340f0;display:grid;place-items:center;flex:none}
+.ic.g{background:#1e2327}
+.ic svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sf{margin-top:auto;font-size:13px;color:#4b5560;text-align:center;padding-top:8px}
+.plinth{width:44%;height:16px;background:#121518;border-radius:0 0 6px 6px}
+.shd{width:90%;height:18px;border-radius:50%;background:rgba(5,10,40,.32);margin-top:-6px}
+@media(max-width:760px){.hg{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "pic" "body"}.tw{padding:28px 0}.sf{display:none}.hb{padding-bottom:48px}.totem{width:min(270px,72vw)}}
+</style>
+<header class="band hero">
+  <nav class="top" aria-label="Principal">
+    <a class="me" href="#">Brayan Carrillo</a>
+    <a href="#experiencia"><span class="es">Experiencia</span><span class="en">Experience</span></a>
+    <a href="#proyectos"><span class="es">Proyectos</span><span class="en">Projects</span></a>
+    <a href="#sobre-mi"><span class="es">Sobre mí</span><span class="en">About</span></a>
+    <a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span></a>
+    <button class="lg" id="lg" type="button"><span class="es" lang="en">English</span><span class="en" lang="es">Español</span></button>
+  </nav>
+  <div class="hg">
+    <div class="ht">
+      <h1>Brayan<br>Carrillo</h1>
+      <p class="role"><span class="es">Desarrollador de software: ciberseguridad, backend e IoT.</span><span class="en">Software developer: cybersecurity, backend and IoT.</span></p>
+    </div>
+    <div class="tw">
+      <div class="totem">
+        <nav class="screen" aria-label="Directorio">
+          <div class="sh"><b><span class="es">Directorio</span><span class="en">Directory</span></b></div>
+          <p class="here"><span class="dot"></span><span class="es">Usted está aquí</span><span class="en">You are here</span></p>
+          <ul class="dir">
+            <li><a href="#experiencia"><span class="ic g"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><span><span class="es">Experiencia</span><span class="en">Experience</span></span></a></li>
+            <li><a href="#flota"><span class="ic"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="16" rx="1.5"/><path d="M12 19v3M9 22h6"/></svg></span><span><span class="es">Tótems interactivos</span><span class="en">Interactive kiosks</span></span></a></li>
+            <li><a href="#suscripcion"><span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M9 11l6 6M15 11l-6 6M8 3v5M16 3v5"/></svg></span><span><span class="es">Espectaculares digitales</span><span class="en">Digital billboards</span></span></a></li>
+            <li><a href="#spei"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M16 7.5c-.8-1.5-2.3-2.2-4-2.2-2.3 0-4 1.2-4 3.1 0 4.3 8.3 2.4 8.3 6.6 0 2-1.9 3.3-4.3 3.3-1.8 0-3.5-.8-4.3-2.3"/></svg></span><span><span class="es">Pagos SPEI</span><span class="en">SPEI payments</span></span></a></li>
+            <li><a href="#sobre-mi"><span class="ic g"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/></svg></span><span><span class="es">Sobre mí</span><span class="en">About me</span></span></a></li>
+            <li><a href="#contacto"><span class="ic g"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 8l9 6 9-6"/></svg></span><span><span class="es">Contacto</span><span class="en">Contact</span></span></a></li>
+          </ul>
+          <p class="sf"><span class="es">Toca un destino</span><span class="en">Tap a destination</span></p>
+        </nav>
+      </div>
+      <div class="plinth"></div>
+      <div class="shd"></div>
+    </div>
+    <div class="hb">
+      <p class="lede"><span class="es">Construyo software que funciona fuera de la pantalla: en la calle, en la red y en los pagos.</span><span class="en">I build software that works beyond the screen: on the street, on the network and in payments.</span></p>
+      <div class="ctas">
+        <a class="btn pri" href="#experiencia"><span class="es">Ver experiencia</span><span class="en">See experience</span></a>
+        <a class="btn" href="https://github.com/BrayanRCS"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a><a class="btn" href="https://www.linkedin.com/in/brayan-rafael-carrillo-solis-0b2524407/"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a><button class="btn wa" type="button"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>WhatsApp</button><button class="btn ml" type="button"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span class="es">Correo</span><span class="en">Email</span></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.xp-s{border-bottom:1px solid var(--line)}
+.xg{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,64px);margin-top:32px;align-items:start}
+.logo{border:1.5px solid var(--line);border-radius:18px;display:grid;place-items:center;padding:clamp(28px,4vw,56px) clamp(20px,3vw,40px)}
+.logo img{width:100%;max-width:320px;height:auto}
+.logo.dk{background:#1e2327;border-color:#1e2327}
+.xg2 .dur{margin-bottom:18px}
+.xg2{margin-top:clamp(32px,4vw,48px);padding-top:clamp(32px,4vw,48px);border-top:1px solid var(--line)}
+
+.xr h3{font-size:clamp(26px,3vw,36px);margin:0 0 6px}
+.co{font-size:19px;font-weight:600;margin:0 0 4px}
+.dt{color:var(--mut);margin:0 0 18px}
+.dur{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.dur b{font:700 clamp(40px,5vw,56px)/1 "Barlow Condensed",sans-serif;color:var(--cob);white-space:nowrap}
+.dur span{color:var(--mut)}
+.tl{display:flex;gap:4px;margin:0 0 22px}
+.tl div{flex:1 1 0;text-align:center;font-size:13px;color:var(--mut)}
+.tl i{display:block;height:12px;border-radius:3px;background:var(--cob);margin-bottom:6px}
+.tl div:last-child i{background:repeating-linear-gradient(90deg,var(--cob) 0 6px,transparent 6px 10px);box-shadow:inset 0 0 0 1.5px var(--cob)}
+.xr .desc{max-width:62ch}
+.pl{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:16px 0 0;padding:0}
+.pl a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--cob);color:var(--ink);text-decoration:none;font-weight:600}
+.pl a:hover{background:var(--tint)}
+@media(max-width:760px){.xg{grid-template-columns:minmax(0,1fr)}.logo{min-height:0}}
+</style>
+<section class="band xp-s" id="experiencia">
+  <div class="wrap">
+    <h2><span class="es">Experiencia</span><span class="en">Experience</span></h2>
+    <div class="xg">
+      <div class="logo"><img src="naranti-logo.png" alt="Naranti" width="720" height="174"></div>
+      <div class="xr">
+        <h3><span class="es">Desarrollo de software e infraestructura</span><span class="en">Software and infrastructure development</span></h3>
+        <p class="co">Naranti</p>
+        <p class="dt"><span class="es">Julio 2026 – actualidad</span><span class="en">July 2026 – present</span></p>
+        <div class="dur"><b id="dur-es" class="es">5 meses</b><b id="dur-en" class="en">5 months</b><span></span></div>
+        <div class="tl" id="tl" aria-hidden="true"><div><i></i>jul</div><div><i></i>ago</div><div><i></i>sep</div><div><i></i>oct</div><div><i></i>nov</div><div><i></i>dic</div></div>
+        <p class="desc"><span class="es">Desarrollo y operación de la plataforma de señalización digital.</span><span class="en">Building and running the digital signage platform.</span></p>
+      </div>
+    </div>
+    <div class="xg xg2">
+      <div class="logo dk"><img src="empress-logo.png" alt="Empress Aplicaciones" width="720" height="151"></div>
+      <div class="xr">
+        <h3><span class="es">Técnico en mantenimiento de equipo de cómputo</span><span class="en">Computer maintenance technician</span></h3>
+        <p class="co">Empress</p>
+        <p class="dt"><span class="es">Agosto 2022 – 2024</span><span class="en">August 2022 – 2024</span></p>
+        <div class="dur"><b class="es">1 año y medio</b><b class="en">1.5 years</b></div>
+        <p class="desc"><span class="es">Mantenimiento preventivo y correctivo de equipo de cómputo: diagnóstico, reemplazo de componentes y puesta en marcha.</span><span class="en">Preventive and corrective computer maintenance: diagnostics, component replacement and bring-up.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+:root{--wall:light-dark(#e9edff,#232a44);--floor:light-dark(#d5dcf7,#1a2036);--store:light-dark(#ffffff,#2d3554)}
+.pi p{color:var(--mut);max-width:60ch;margin-top:12px;font-size:19px}
+.proj{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);grid-template-areas:"vis head" "vis body";column-gap:clamp(24px,4vw,64px);align-items:start}
+.proj.flip{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"head vis" "body vis"}
+.ph{grid-area:head;align-self:end}
+.proj .pb{align-self:start}
+@media(min-width:861px){.proj{grid-template-areas:"vis head" "vis body";align-items:center}.proj.flip{grid-template-areas:"head vis" "body vis"}}
+.pb{grid-area:body}
+.vis{grid-area:vis;margin:0;background:var(--wall);border-radius:18px;overflow:hidden}
+.vis svg{display:block;width:100%;height:auto}
+.vis figcaption{font-size:13px;color:var(--mut);padding:8px 16px 12px}
+.alt .vis{background:var(--bg)}
+.vis.photo{display:block;background:none;justify-self:start}
+@media(min-width:861px){#flota .proj,#spei .proj{grid-template-columns:max-content minmax(0,1fr)}}
+.vis.shot img{border:1.5px solid var(--line);border-radius:18px}
+.vis.photo img{display:block;width:auto;max-width:100%;height:min(640px,82vh);object-fit:cover}
+@media(max-width:860px){.vis.photo img{width:100%;height:auto;max-height:560px;object-position:50% 40%}}
+.meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:0 0 14px;font-weight:600;font-size:15px}
+.st{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:999px;background:var(--tint)}
+.alt .st{background:var(--bg)}
+.st i{width:9px;height:9px;border-radius:50%;background:var(--cob)}
+.ph h2{margin-bottom:14px;font-size:clamp(30px,3.4vw,44px)}
+.ph p{color:var(--mut);font-size:19px;max-width:42ch}
+.facts{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px}
+.facts li{display:flex;gap:14px;align-items:baseline;padding:12px 0;border-top:1px solid var(--line);font-size:18px;font-weight:500;line-height:1.35}
+.facts b{font:700 30px/1 "Barlow Condensed",sans-serif;color:var(--cob);min-width:2.6em;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 0}
+.tags li{border:1.5px solid var(--line);border-radius:6px;padding:3px 10px;font-size:15px;font-weight:500}
+.more{grid-area:more;margin-top:28px;border-top:1.5px solid var(--line)}
+.more summary{cursor:pointer;min-height:52px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px;list-style:none}
+.more summary::-webkit-details-marker{display:none}
+.more summary::before{content:"";width:9px;height:9px;border-right:2.5px solid var(--cob);border-bottom:2.5px solid var(--cob);transform:rotate(-45deg);transition:transform .2s}
+.more[open] summary::before{transform:rotate(45deg)}
+.more summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.inner{padding:8px 0 12px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.inner h3{font-size:20px}
+.inner ul{margin:0;padding-left:1.1em}.inner li{margin-bottom:8px}
+.node{border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:9px 12px;font-weight:500;line-height:1.3;font-size:15px}
+.node.k{background:var(--cob);color:#fff;border-color:var(--cob)}
+.node.x{border:2px dashed var(--red);background:transparent}
+.vl{width:2px;height:14px;background:var(--cob);margin:0 auto}
+.ln{font-weight:600;margin:0 0 8px;font-size:15px;color:var(--mut)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;text-align:center}
+.steps{margin:0;padding-left:1.3em}.steps li{margin-bottom:8px}
+@media(max-width:860px){.proj,.proj.flip{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "vis" "body"}.vis{margin:6px 0 18px}.inner{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="proyectos" style="padding-bottom:0">
+  <div class="wrap">
+    <h2><span class="es">Proyectos</span><span class="en">Projects</span></h2>
+  </div>
+</section>
+
+<section class="band" id="flota">
+  <div class="wrap proj">
+    <div class="ph">
+      <p class="meta"><span>Naranti Smart City</span><span class="st"><i></i><span class="es">En producción</span><span class="en">In production</span></span></p>
+      <h2><span class="es">Tótems interactivos</span><span class="en">Interactive kiosks</span></h2>
+      <p><span class="es">Publicidad y navegación para visitantes de una plaza comercial.</span><span class="en">Advertising and wayfinding for shopping mall visitors.</span></p>
+    </div>
+    <figure class="vis photo">
+      <img src="totem-altozano.jpg" width="900" height="1600" alt="Tótem interactivo instalado en una plaza comercial, mostrando una campaña navideña">
+    </figure>
+    <div class="pb">
+      <ul class="tags"><li><i class="devicon-raspberrypi-plain" aria-hidden="true"></i>Raspberry Pi</li><li><i class="devicon-linux-plain" aria-hidden="true"></i>Linux</li><li><i class="devicon-javascript-plain" aria-hidden="true"></i>JavaScript</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="suscripcion" style="background:var(--tint)">
+  <div class="wrap proj flip">
+    <div class="ph">
+      <p class="meta"><span><span class="es">Espectaculares digitales</span><span class="en">Digital billboards</span></span><span class="st"><i></i><span class="es">En producción</span><span class="en">In production</span></span></p>
+      <h2><span class="es">Plataforma web para gestión de campañas publicitarias en espectaculares digitales</span><span class="en">Web platform for managing ad campaigns on digital billboards</span></h2>
+      <p><span class="es">Publicación de campañas sin suscripciones externas.</span><span class="en">Campaign publishing with no external subscriptions.</span></p>
+    </div>
+    <figure class="vis">
+      <svg viewBox="0 0 640 440" role="img" aria-label="Ilustración: una laptop publica una campaña que aparece en una pantalla LED grande; una etiqueta de pago mensual tachada">
+        <defs><linearGradient id="gB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2340f0"/><stop offset="1" stop-color="#6a83ff"/></linearGradient>
+          <pattern id="px" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.2" fill="#fff" opacity=".2"/></pattern>
+          <marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2340f0"/></marker></defs>
+        <rect width="640" height="440" fill="var(--wall)"/><rect y="372" width="640" height="68" fill="var(--floor)"/>
+        <rect x="150" y="250" width="14" height="124" fill="#3a434b"/><rect x="476" y="250" width="14" height="124" fill="#3a434b"/>
+        <rect x="56" y="26" width="528" height="236" rx="8" fill="#1e2327"/>
+        <rect x="70" y="40" width="500" height="208" fill="url(#gB)"/><rect x="70" y="40" width="500" height="208" fill="url(#px)"/>
+        <g font-family="Barlow Condensed,Barlow,sans-serif" font-weight="700" fill="#fff">
+          <text class="es" x="100" y="132" font-size="60">Gran apertura</text><text class="en" x="100" y="132" font-size="60">Grand opening</text>
+          <text class="es" x="102" y="178" font-size="26" font-weight="600">Sábado, 10 de la mañana</text><text class="en" x="102" y="178" font-size="26" font-weight="600">Saturday, 10 am</text>
+        </g>
+        <path d="M296 336C390 336 410 310 410 272" fill="none" stroke="#2340f0" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#ah)"/>
+        <rect x="64" y="280" width="232" height="140" rx="8" fill="#1e2327"/><rect x="74" y="290" width="212" height="118" rx="3" fill="#f7f9ff"/>
+        <polygon points="46,420 314,420 330,434 30,434" fill="#3a434b"/>
+        <g font-family="Barlow,sans-serif" fill="#15191c">
+          <text class="es" x="88" y="314" font-size="15" font-weight="600">Subir campaña</text><text class="en" x="88" y="314" font-size="15" font-weight="600">Upload campaign</text>
+          <rect x="88" y="324" width="184" height="26" rx="4" fill="#e6eaff"/><text x="98" y="342" font-size="13">apertura.mp4</text>
+          <rect x="88" y="362" width="88" height="30" rx="15" fill="#2340f0"/>
+          <text class="es" x="104" y="382" font-size="14" font-weight="600" fill="#fff">Publicar</text><text class="en" x="108" y="382" font-size="14" font-weight="600" fill="#fff">Publish</text>
+          <text class="es" x="188" y="382" font-size="14" font-weight="600" fill="#2340f0">✓ Publicado</text><text class="en" x="188" y="382" font-size="14" font-weight="600" fill="#2340f0">✓ Published</text>
+        </g>
+        <rect x="430" y="292" width="160" height="64" rx="10" fill="var(--wall)" stroke="#ff3b30" stroke-width="2" stroke-dasharray="6 5"/>
+        <text class="es" x="510" y="334" font-size="28" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="700" fill="var(--ink)">$ / mes</text><text class="en" x="510" y="334" font-size="28" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="700" fill="var(--ink)">$ / month</text>
+        <line x1="440" y1="346" x2="580" y2="302" stroke="#ff3b30" stroke-width="4" stroke-linecap="round"/>
+        <text class="es" x="510" y="400" font-size="16" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="600" fill="var(--ink)">Sin suscripción</text><text class="en" x="510" y="400" font-size="16" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="600" fill="var(--ink)">No subscription</text>
+      </svg>
+    </figure>
+    <div class="pb">
+      <ul class="tags"><li><i class="devicon-javascript-plain" aria-hidden="true"></i>JavaScript</li><li><i class="fa-solid fa-globe" aria-hidden="true"></i>Web</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="spei">
+  <div class="wrap proj">
+    <div class="ph">
+      <p class="meta"><span>SPEI-BANXICO</span><span class="st"><i></i><span class="es">En producción</span><span class="en">In production</span></span></p>
+      <h2><span class="es">Conciliación de pagos SPEI</span><span class="en">SPEI payment reconciliation</span></h2>
+      <p><span class="es">Identifica cada transferencia y confirma el pedido automáticamente.</span><span class="en">Identifies each transfer and confirms the order automatically.</span></p>
+    </div>
+    <figure class="vis photo shot">
+      <img src="spei-pago.jpg" width="900" height="1231" alt="Pantalla de pago por SPEI: recibo de 200 pesos con aviso de centavos para identificar el pago, selección de banco y botón Pagar">
+    </figure>
+    <div class="pb">
+      <ul class="tags"><li><i class="fa-solid fa-building-columns" aria-hidden="true"></i>SPEI</li><li><i class="fa-solid fa-server" aria-hidden="true"></i>Backend</li></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.dark{background:var(--gb);color:#eef1f3}
+.dark .mutd{color:#aab4bd}
+.ab{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:28px}
+.xp{list-style:none;margin:0;padding:0}
+.xp li{border-top:1px solid #3a434c;padding:14px 0}
+.xp b{display:block;font-size:18px}
+.xp b i{width:1.4em;color:#aab4bd}
+.xp .w{padding-left:1.7em;display:block}
+.xp span.w{color:#aab4bd}
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;margin-top:28px}
+.sk h3{font-size:20px;margin-bottom:6px}
+.sk p{color:#c9d1d8;font-size:16px}
+@media(max-width:860px){.ab,.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dark" id="sobre-mi">
+  <div class="wrap">
+    <h2><span class="es">Sobre mí</span><span class="en">About me</span></h2>
+    <div class="ab">
+      <div>
+        <p><span class="es">Estudiante de Ingeniería en Sistemas Computacionales.</span><span class="en">Computer Systems Engineering student.</span></p>
+        <p><span class="es">Trabajo desde la terminal y con agentes de IA.</span><span class="en">I work from the terminal, alongside AI agents.</span></p>
+        <div class="sk">
+          <div><h3><i class="fa-solid fa-cloud" aria-hidden="true"></i><span class="es">Backend y nube</span><span class="en">Backend and cloud</span></h3><ul class="chips"><li><i class="devicon-python-plain" aria-hidden="true"></i>Python</li><li><i class="devicon-javascript-plain" aria-hidden="true"></i>JavaScript</li><li><i class="devicon-typescript-plain" aria-hidden="true"></i>TypeScript</li><li><i class="devicon-nodejs-plain" aria-hidden="true"></i>Node.js</li><li><i class="devicon-firebase-plain" aria-hidden="true"></i>Firebase</li><li><i class="devicon-vercel-original" aria-hidden="true"></i>Vercel</li><li><i class="devicon-docker-plain" aria-hidden="true"></i>Docker</li></ul></div>
+          <div><h3><i class="fa-solid fa-microchip" aria-hidden="true"></i><span class="es">IoT y hardware</span><span class="en">IoT and hardware</span></h3><ul class="chips"><li><i class="devicon-raspberrypi-plain" aria-hidden="true"></i>Raspberry Pi</li><li><i class="fa-solid fa-microchip" aria-hidden="true"></i>ESP32</li><li><i class="devicon-linux-plain" aria-hidden="true"></i>Linux</li><li><i class="devicon-bash-plain" aria-hidden="true"></i>Bash</li></ul></div>
+          <div><h3><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><span class="es">Redes y seguridad</span><span class="en">Networking and security</span></h3><ul class="chips"><li>Wireshark</li><li>tcpdump</li><li>OWASP ZAP</li><li>Metasploit</li><li>SQLmap</li><li>Parrot OS</li></ul></div>
+          <div><h3><i class="fa-solid fa-terminal" aria-hidden="true"></i><span class="es">Flujo de trabajo</span><span class="en">Workflow</span></h3><ul class="chips"><li><i class="devicon-git-plain" aria-hidden="true"></i>Git</li><li><i class="fa-solid fa-terminal" aria-hidden="true"></i>Terminal</li><li><i class="fa-solid fa-robot" aria-hidden="true"></i><span class="es">Agentes de IA</span><span class="en">AI agents</span></li><li><i class="devicon-slack-plain" aria-hidden="true"></i>Slack</li><li><i class="devicon-notion-plain" aria-hidden="true"></i>Notion</li></ul></div>
+        </div>
+      </div>
+      <ul class="xp">
+        <li><b><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> <span class="es">Ingeniería en Sistemas Computacionales</span><span class="en">B.Eng. in Computer Systems Engineering</span></b><span class="w"><span class="es">En curso</span><span class="en">In progress</span></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.ct{background:var(--cob);color:#fff}
+.ct .row{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px}
+.ct p{max-width:52ch;color:rgba(255,255,255,.9);margin-top:14px}
+.ft{background:var(--gb);color:#aab4bd;font-size:15px;padding:22px max(5vw,16px)}
+.ft .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+<section class="band ct" id="contacto">
+  <div class="wrap row">
+    <div>
+      <h2><span class="es">Hablemos</span><span class="en">Let's talk</span></h2>
+
+    </div>
+    <div class="ctas"><a class="btn pri" href="https://github.com/BrayanRCS"><i class="fa-brands fa-github" aria-hidden="true"></i><span class="es">Ver mi GitHub</span><span class="en">See my GitHub</span></a><a class="btn" href="https://www.linkedin.com/in/brayan-rafael-carrillo-solis-0b2524407/"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a><button class="btn wa" type="button"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>WhatsApp</button><button class="btn ml" type="button"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span class="es">Correo</span><span class="en">Email</span></button></div>
+  </div>
+</section>
+<footer class="ft"><div class="wrap"><span>© 2026 Brayan Carrillo</span><span style="display:flex;gap:18px;flex-wrap:wrap"><a class="fl" href="https://github.com/BrayanRCS"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a><a class="fl" href="https://www.linkedin.com/in/brayan-rafael-carrillo-solis-0b2524407/"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a></span></div></footer>
+
+<script>
+{
+  const r=document.documentElement;
+  const b=document.getElementById('lg');
+  const set=v=>{r.lang=v;try{localStorage.setItem('bc-lang',v)}catch(e){}};
+  let saved=null;
+  try{saved=localStorage.getItem('bc-lang')}catch(e){}
+  if(saved==='en'||saved==='es')set(saved);
+  b.addEventListener('click',()=>set(r.lang==='es'?'en':'es'));
+  const wd=[53,50,51,49,50,53,53,48,54,54,50,55].map(c=>String.fromCharCode(c)).join('');
+  const wmsg={es:'Hola Brayan, vi tu portafolio.',en:'Hi Brayan, I saw your portfolio.'};
+  const whref=()=>'https://wa.me/'+wd+'?text='+encodeURIComponent(wmsg[r.lang]||wmsg.es);
+  for(const w of document.querySelectorAll('button.wa')){
+    w.addEventListener('click',()=>{
+      const a=document.createElement('a');
+      a.className='btn wa-open';a.href=whref();
+      a.innerHTML=(()=>{const f='+'+wd.slice(0,2)+' '+wd.slice(2,5)+' '+wd.slice(5,8)+' '+wd.slice(8);return '<i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span class="es">Abrir chat: '+f+'</span><span class="en">Open chat: '+f+'</span>'})();
+      w.replaceWith(a);a.focus();
+    });
+  }
+  b.addEventListener('click',()=>{for(const a of document.querySelectorAll('a.wa-open'))a.href=whref()});
+  const md=[99,97,114,114,105,108,108,111,115,111,108,105,115,98,114,97,121,97,110,64,103,109,97,105,108,46,99,111,109].map(c=>String.fromCharCode(c)).join('');
+  const msub={es:'Contacto desde tu portafolio',en:'Contact from your portfolio'};
+  const mhref=()=>'mailto:'+md+'?subject='+encodeURIComponent(msub[r.lang]||msub.es);
+  for(const w of document.querySelectorAll('button.ml')){
+    w.addEventListener('click',()=>{
+      const box=document.createElement('span');box.className='mlbox';
+      const a=document.createElement('a');a.className='btn ml-open';a.href=mhref();a.innerHTML='<i class="fa-solid fa-envelope" aria-hidden="true"></i>';a.append(md);
+      const c=document.createElement('button');c.type='button';c.className='btn';
+      c.innerHTML='<i class="fa-regular fa-copy" aria-hidden="true"></i><span class="es">Copiar</span><span class="en">Copy</span>';
+      c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(md);c.innerHTML='<i class="fa-solid fa-check" aria-hidden="true"></i><span class="es">Copiado</span><span class="en">Copied</span>'}catch(e){c.innerHTML='<span class="es">Selecciona y copia</span><span class="en">Select and copy</span>'}});
+      box.append(a,c);w.replaceWith(box);a.focus();
+    });
+  }
+  b.addEventListener('click',()=>{for(const a of document.querySelectorAll('a.ml-open'))a.href=mhref()});
+  const st=new Date(2026,6,9),now=new Date();
+  let m=(now.getFullYear()-st.getFullYear())*12+now.getMonth()-st.getMonth();
+  if(now.getDate()<st.getDate())m--;
+  if(m<0)m=0;
+  const y=Math.floor(m/12),mm=m%12;
+  const es=(y?y+(y>1?' años':' año'):'')+(y&&mm?' y ':'')+(mm||!y?mm+(mm===1?' mes':' meses'):'');
+  const en=(y?y+(y>1?' years':' year'):'')+(y&&mm?' ':'')+(mm||!y?mm+(mm===1?' month':' months'):'');
+  document.getElementById('dur-es').textContent=es;
+  document.getElementById('dur-en').textContent=en;
+  const tl=document.getElementById('tl');
+  const ms=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+  const total=(now.getFullYear()-st.getFullYear())*12+now.getMonth()-st.getMonth()+1;
+  if(total>=1&&total<=18){let h='';for(let i=0;i<total;i++){const d=new Date(2026,6+i,1);h+='<div><i></i>'+ms[d.getMonth()]+(d.getMonth()===0?' '+String(d.getFullYear()).slice(2):'')+'</div>'}tl.innerHTML=h}
+  else tl.style.display='none';
+}
+</script>
+</body>
+</html>
