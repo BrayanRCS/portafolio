@@ -188,6 +188,11 @@ button.btn{font:inherit;font-weight:600;color:inherit;background:transparent;cur
 .proj .pb{align-self:start}
 @media(min-width:861px){.proj{grid-template-areas:"vis head" "vis body";align-items:center}.proj.flip{grid-template-areas:"head vis" "body vis"}}
 .pb{grid-area:body}
+.gal{display:grid;grid-template-columns:minmax(0,1.43fr) minmax(0,1fr);gap:16px;margin-top:clamp(24px,3vw,40px)}
+.gal figure{margin:0}
+.gal img{display:block;width:100%;height:clamp(220px,28vw,360px);object-fit:cover;border-radius:18px}
+.gal figcaption{font-size:13px;color:var(--mut);padding:8px 4px 0}
+@media(max-width:760px){.gal{grid-template-columns:minmax(0,1fr)}.gal img{height:auto}}
 .vis{grid-area:vis;margin:0;background:var(--wall);border-radius:18px;overflow:hidden}
 .vis svg{display:block;width:100%;height:auto}
 .vis figcaption{font-size:13px;color:var(--mut);padding:8px 16px 12px}
@@ -287,6 +292,16 @@ button.btn{font:inherit;font-weight:600;color:inherit;background:transparent;cur
     <div class="pb">
       <ul class="tags"><li><i class="devicon-javascript-plain" aria-hidden="true"></i>JavaScript</li><li><i class="fa-solid fa-globe" aria-hidden="true"></i>Web</li></ul>
     </div>
+  </div>
+  <div class="wrap gal">
+    <figure>
+      <img src="espectaculares-camaras.jpg" width="1400" height="751" loading="lazy" alt="Cuatro cámaras de monitoreo muestran espectaculares LED de Naranti en distintas avenidas, transmitiendo campañas en vivo">
+      <figcaption><span class="es">Monitoreo en vivo de las pantallas desde sus cámaras.</span><span class="en">Live monitoring of the screens from their cameras.</span></figcaption>
+    </figure>
+    <figure>
+      <img src="espectacular-calle.jpg" width="1400" height="1050" loading="lazy" alt="Espectacular LED de Naranti sobre un edificio en un cruce de avenidas, mostrando una campaña de descuento">
+      <figcaption><span class="es">Campaña publicada en un espectacular en la calle.</span><span class="en">A campaign running on a street billboard.</span></figcaption>
+    </figure>
   </div>
 </section>
 
